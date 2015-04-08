@@ -1,4 +1,4 @@
-### `1. Descrição do Projeto`
+## `1. Descrição do Projeto`
 
 O sistema elaborado para um Pet Shop será desenvolvido na linguagem Java com várias funções para otimizar todo o processo de atendimento. De início, será realizado um cadastro do funcionário, do cliente e do animal. Sendo esses últimos diretamente relacionados e cliente sendo multivalorado, visto que um cliente pode ter mais de um animal. O cadastro do animal implicará na criação de uma ficha, que poderá ser clínica ou não.
 
@@ -8,9 +8,9 @@ A outra ficha será destinada para banho e tosa. Embora sejam processos diferent
 
 Além da parte de atendimentos, o Pet Shop terá um espaço loja, com utensílios para o animal e seu dono. Portanto, o sistema também terá uma parte genérica de vendas (Estoque, vendas, fornecedores, etc.).
 
-###`2. Requisitos`
+##`2. Requisitos`
 
 
-##2.1 Requisitos Funcionais
+###2.1 Requisitos Funcionais
  
 Os requisitos funcionais para um sistema descrevem a funcionalidade ou os serviços que se espera que o sistema forneça. Eles dependem do tipo de software que está sendo desenvolvido, dos usuários de software que se espera verificar e do tipo de sistema que está sendo desenvolvido. Quando expressos como requisitos de usuário, eles são normalmente descritos de um modo bastante geral, mas os requisitos funcionais de sistema descrevem a função do sistema detalhadamente, suas entradas e saídas, exceções etc. (SOMMERVILLE 2004).
