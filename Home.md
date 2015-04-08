@@ -22,8 +22,36 @@ Os requisitos funcionais para um sistema descrevem a funcionalidade ou os servi�
 * RF005: Cadastrar Cirurgia
 * RF006: Cadastrar Produto
 * RF007: Cadastrar Consulta
-* RF009: Cadastrar Vacina
-* RF010: Cadastrar Serviço
+* RF008: Cadastrar Vacina
+* RF009: Cadastrar Serviço
+* RF010: Editar Cadastro de Funcionário
+* RF011: Editar Cadastro de Cliente
+* RF012: Editar Cadastro de Animal
+* RF013: Editar Cadastro de Ficha
+* RF014: Editar Cadastro de Cirurgia
+* RF015: Editar Cadastro de Produto
+* RF016: Editar Cadastro de Consulta
+* RF017: Editar Cadastro de Vacina
+* RF018: Editar Cadastro de Serviço
+* RF019: Excluir Cadastro de Funcionário
+* RF020: Excluir Cadastro de Cliente
+* RF021: Excluir Cadastro de Animal
+* RF022: Excluir Cadastro de Ficha
+* RF023: Excluir Cadastro de Cirurgia
+* RF024: Excluir Cadastro de Produto
+* RF025: Excluir Cadastro de Consulta
+* RF026: Excluir Cadastro de Vacina
+* RF027: Excluir Cadastro de Serviço
+* RF028: Listar Cadastro de Funcionário
+* RF029: Listar Cadastro de Cliente
+* RF030: Listar Cadastro de Animal
+* RF031: Listar Cadastro de Ficha
+* RF032: Listar Cadastro de Cirurgia
+* RF033: Listar Cadastro de Produto
+* RF034: Listar Cadastro de Consulta
+* RF035: Listar Cadastro de Vacina
+* RF036: Listar Cadastro de Serviço
+
 
 ###2.2 Requisitos Não-Funcionais
 
