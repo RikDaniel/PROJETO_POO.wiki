@@ -1,4 +1,4 @@
-`1. Descrição do Projeto`
+### `1. Descrição do Projeto`
 
 O sistema elaborado para um Pet Shop será desenvolvido na linguagem Java com várias funções para otimizar todo o processo de atendimento. De início, será realizado um cadastro do funcionário, do cliente e do animal. Sendo esses últimos diretamente relacionados e cliente sendo multivalorado, visto que um cliente pode ter mais de um animal. O cadastro do animal implicará na criação de uma ficha, que poderá ser clínica ou não.
 
