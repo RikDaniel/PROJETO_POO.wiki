@@ -8,7 +8,7 @@ A outra ficha será destinada para banho e tosa. Embora sejam processos diferent
 
 Além da parte de atendimentos, o Pet Shop terá um espaço loja, com utensílios para o animal e seu dono. Portanto, o sistema também terá uma parte genérica de vendas (Estoque, vendas, fornecedores, etc.).
 
-# `2. Requisitos`
+###`2. Requisitos`
 
 
 2.1 Requisitos Funcionais
