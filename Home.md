@@ -16,13 +16,6 @@ Além da parte de atendimentos, o Pet Shop terá um espaço loja, com utensílio
 Os requisitos funcionais para um sistema descrevem a funcionalidade ou os serviços que se espera que o sistema forneça. Eles dependem do tipo de software que está sendo desenvolvido, dos usuários de software que se espera verificar e do tipo de sistema que está sendo desenvolvido. Quando expressos como requisitos de usuário, eles são normalmente descritos de um modo bastante geral, mas os requisitos funcionais de sistema descrevem a função do sistema detalhadamente, suas entradas e saídas, exceções etc. (SOMMERVILLE 2004).
 
 * RF001: Cadastrar Funcionário
-
-Identificação:	[RF001] 
-Casos de Uso relacionados:	[UC01]
-Descrição:	O administrador do sistema poderá cadastrar funcionário no sistema. No cadastro de funcionário deverá conter os campos: Nome do Funcionário, endereço, RG e contato.
-Prioridade: 	 Essencial	• Importante	• Desejável
-
-
 * RF002: Cadastrar Cliente
 * RF003: Cadastrar Animal
 * RF004: Cadastrar Ficha
@@ -30,9 +23,15 @@ Prioridade: 	 Essencial	• Importante	• Desejável
 * RF006: Cadastrar Produto
 * RF007: Cadastrar Consulta
 * RF009: Cadastrar Vacina
-* RF010: 
-* RF011: 
-* RF012: 
-* RF013: 
+* RF010: Cadastrar Serviço
 
 ###2.2 Requisitos Não-Funcionais
+
+Os requisitos não funcionais, como o nome sugere, são aqueles que não dizem respeito diretamente às funções específicas fornecidas pelo sistema. Eles podem estar relacionados a propriedades de sistema emergentes, como confiabilidade, tempo de resposta e espaço em disco. Como alternativa, eles podem definir restrições para o sistema, como a capacidade dos dispositivos de E/S (entrada e saída) e as representações de dados utilizadas nas interfaces de sistema, (SOMMERVILLE 2004).
+
+* RNF001 Desenvolvimento em Java
+* RNF002 Utilização do SGBD Oracle
+* RNF003 
+* RNF004 
+* RNF005 
+* RNF006 
