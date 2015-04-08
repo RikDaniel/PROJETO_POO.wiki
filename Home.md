@@ -42,24 +42,23 @@ Os requisitos funcionais para um sistema descrevem a funcionalidade ou os servi�
 * RF025: Excluir Cadastro de Consulta
 * RF026: Excluir Cadastro de Vacina
 * RF027: Excluir Cadastro de Serviço
-* RF028: Listar Cadastro de Funcionário
-* RF029: Listar Cadastro de Cliente
-* RF030: Listar Cadastro de Animal
-* RF031: Listar Cadastro de Ficha
-* RF032: Listar Cadastro de Cirurgia
-* RF033: Listar Cadastro de Produto
-* RF034: Listar Cadastro de Consulta
-* RF035: Listar Cadastro de Vacina
-* RF036: Listar Cadastro de Serviço
+* RF028: Listar Funcionário
+* RF029: Listar Cliente
+* RF030: Listar Animal
+* RF031: Listar Ficha
+* RF032: Listar Cirurgia
+* RF033: Listar Produto
+* RF034: Listar Consulta
+* RF035: Listar Vacina
+* RF036: Listar Serviço
 
 
 ###2.2 Requisitos Não-Funcionais
 
-Os requisitos não funcionais, como o nome sugere, são aqueles que não dizem respeito diretamente às funções específicas fornecidas pelo sistema. Eles podem estar relacionados a propriedades de sistema emergentes, como confiabilidade, tempo de resposta e espaço em disco. Como alternativa, eles podem definir restrições para o sistema, como a capacidade dos dispositivos de E/S (entrada e saída) e as representações de dados utilizadas nas interfaces de sistema, (SOMMERVILLE 2004).
+Os requisitos não funcionais, como o nome sugere, são aqueles que não dizem respeito diretamente às funções específicas fornecidas pelo sistema. Eles podem estar relacionados a propriedades de sistema emergentes, como confiabilidade, tempo de resposta e espaço em disco. Como alternativa, eles podem definir restrições para o sistema, como a capacidade dos dispositivos de E/S (entrada e saída) e as representações de dados utilizadas nas interfaces de sistema (SOMMERVILLE 2004).
 
 * RNF001 Desenvolvimento em Java
 * RNF002 Utilização do SGBD Oracle
-* RNF003 
-* RNF004 
-* RNF005 
-* RNF006 
+* RNF003 Tempo de Desenvolvimento
+* RNF004 Mensagem de retorno
+* RNF005 Menus bem Estruturados
