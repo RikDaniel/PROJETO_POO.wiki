@@ -1,1 +1,1 @@
-![](<imgsrc="https://camo.githubusercontent.com/ddd50fbb24417dd935f19bff677f283149448c9d/687474703a2f2f696d616765736861636b2e636f6d2f612f696d673931322f323930392f724d4d3155472e706e67" width="900" height="600" data-canonical-src="http://imageshack.com/a/img907/6240/LViVZy.png">)
+![Diagrama de Classes](<img src="https://camo.githubusercontent.com/ddd50fbb24417dd935f19bff677f283149448c9d/687474703a2f2f696d616765736861636b2e636f6d2f612f696d673931322f323930392f724d4d3155472e706e67" width="900" height="600" data-canonical-src="http://imageshack.com/a/img907/6240/LViVZy.png">)
